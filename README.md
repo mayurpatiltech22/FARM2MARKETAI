@@ -1,67 +1,40 @@
-# Welcome to our agriconnect project
+# KrishiConnect Maharashtra (Farm2MarketAI)
 
-## Project info
+**Empowering Maharashtra's Farmers with Better Prices**
 
-**URL**: https://techtokrishiconnect.netlify.app
+KrishiConnect Maharashtra is an AI-powered B2B agricultural marketplace and price discovery platform connecting farmers and Farmer Producer Organizations (FPOs) directly with verified corporate buyers across major mandis in Maharashtra.
 
-## How can I edit this code?
+🌐 **Live Demo:** [https://farm2marketai.vercel.app/](https://farm2marketai.vercel.app/)
 
-There are several ways of editing your application.
-**Project Decription**
-Our project is a smart agriculture platform that helps farmers reduce costs and increase productivity. Farmers can buy seeds, fertilizers, and other inputs directly from companies at lower prices. The platform also connects farmers with landless labour groups for farming work.
-It provides access to government schemes, 24×7 weather updates, live market prices, and farm equipment rental like tractors and tools. This solution makes farming more affordable, connected, and technology-driven.
+---
 
-**we have Used Lovable ai here**
+## Core Features
 
-**Deployment link**: https://techtokrishiconnect.netlify.app
+* **B2B Crop Marketplace:** Farmers and FPOs can publish quality-verified harvest lots with crop grade, moisture levels, volume, and pricing details to reach bulk corporate buyers.
+* **Live e-Auctions:** Real-time competitive bidding for agricultural produce to maximize farmer price realization.
+* **AI Market Intelligence & Price Discovery:** Predictive trend analytics, optimal selling date recommendations, and multi-mandi arbitrage insights across hubs like Vashi (Mumbai), Lasalgaon, and Nagpur.
+* **AI Matching Engine:** Calculates **Net Realization** (`Price − Transport − Handling`) to rank optimal matches between farmer crop lots and corporate buyer requirements.
+* **Digital Negotiations:** End-to-end offer and counter-offer workflow with timestamped negotiation trails.
+* **Escrow-Style Milestone Payments:** Secure, transparent payment tracking across four stages:
+  * **30%** Advance
+  * **20%** On Quality Inspection
+  * **40%** On Delivery
+  * **10%** Final Settlement
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## Tech Stack
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+* **Frontend:** React, TypeScript, Vite, Tailwind CSS
+* **Backend & Auth:** Supabase (PostgreSQL, Authentication, Real-time APIs)
+* **AI Integration:** Google Gemini API
+* **Deployment:** Vercel
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
+## Local Development Setup
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-
-
+### 1. Clone the Repository
+```bash
+git clone [https://github.com/mayurpatiltech22/FARM2MARKETAI.git](https://github.com/mayurpatiltech22/FARM2MARKETAI.git)
+cd FARM2MARKETAI
